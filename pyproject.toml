@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiangong-long"
+version = "0.1.0"
+description = "Unofficial LoNG reproduction for Tiangong 3 humanoid simulation"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<2", "torch>=2.5", "warp-lang>=1.12", "trimesh>=4", "tensorboard>=2.15"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.7", "mujoco>=3.3"]
+
+[tool.setuptools]
+packages = ["tiangong_long"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

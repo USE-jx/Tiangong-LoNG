@@ -1,0 +1,8 @@
+# Versions used for CPU checks. Install Isaac Lab and its GPU PyTorch separately.
+numpy==1.26.0
+torch==2.7.0
+warp-lang==1.12.1
+trimesh==4.5.1
+mujoco==3.3.2
+matplotlib==3.10.3
+pytest==9.0.3
